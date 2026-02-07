@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Projects page of Alex Wu's Online Resume">
+        <link type="text/css" rel="stylesheet" href="style.css">
+        <title>Projects | Resume</title>
+    </head>
+    <body>
+        <div id="page-wrapper">
+            <header>
+                    <h1>Alex Wu</h1>
+                    <p>Projects</p>
+            </header>
+
+        <div id="nav-main">
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="certifications.html">Certifications</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="references.html">References</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <h3>Projects</h3>
+
+                <div id="calculator">
+                    <h3>JavaScript Calculator</h3>
+
+                    <div id="calc-inputs">
+                        <label for="first-number">First Number:</label>
+                        <input type="text" id="first-number">
+                        <label for="second-number">Second Number:</label>
+                        <input type="text" id="second-number">
+                    </div>
+
+                    <div id="calc-buttons">
+                        <button type="button" onclick="addition()">+</button>
+                        <button type="button" onclick="subtraction()">-</button>
+                        <button type="button" onclick="multiplication()">*</button>
+                        <button type="button" onclick="division()">/</button>
+                        <button type="button" onclick="power()">**</button>
+                        <button type="button" onclick="clearAll()">Clear</button>
+                    </div>
+
+                    <h3 id="output"></h3>
+                </div>
+
+            </main>
+
+        </div>
+
+            <footer>
+                <p>All Rights Reserved by Alex Wu <a href="">Credits</a> &#169;</p>
+                <div id="time-date"></div>
+            </footer>
+
+        </div>
+        <script type="text/javascript" src="calculator.js"></script>
+    </body>
+</html>

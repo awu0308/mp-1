@@ -1,0 +1,245 @@
+/*
+    em = relative to the font-size of the PARENT element.
+    If the parent has font-size 20px, then 1em = 20px inside
+    that parent. em compounds when nested, so a child inside
+    a child can cause unexpected sizes.
+
+    rem = "root em", relative to the font-size of the <html>
+    element. If html is 16px, then 1rem = 16px everywhere.
+    rem does NOT compound, so it stays consistent no matter
+    how deeply nested the element is.
+*/
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*Centering the page*/
+#page-wrapper{
+    width: 80vw;
+    margin: 0 auto;
+}
+
+/*Header starts*/
+header{
+    padding: 1%;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+}
+/*Header ends*/
+
+/*Two column container starts:*/
+#nav-main{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+nav{
+    background-color: #34495e;
+    width: 30%;
+}
+
+nav ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+nav li{
+    width: 80%;
+    background-color: #1abc9c;
+    padding: 1%;
+    margin: 18% auto;
+    text-align: center;
+}
+
+nav a{
+    text-decoration: none;
+    font-size: calc(2px + 1.3vw);
+    color: #2c3e50;
+}
+
+main{
+    padding: 1% 2%;
+    /*at least 100vh*/
+    height: 150vh;
+    background-color: #eaeded;
+    text-align: center;
+    width: 70%;
+}
+
+#this-one{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin: 5% 0;
+}
+
+main p{
+    line-height: 100%;
+    font-size: calc(2px + 2vw);
+    padding: 2%;
+}
+
+main h3{
+    text-align: center;
+    margin: 2% 0;
+    font-size: calc(2px + 2vw);
+    color: #2c3e50;
+}
+
+main img{
+    max-width: 40%;
+}
+
+main ul{
+    text-align: left;
+    padding-left: 5%;
+    margin: 2% 0;
+}
+
+main li{
+    font-size: calc(2px + 1.5vw);
+    padding: 1%;
+}
+
+main a{
+    color: #1abc9c;
+}
+
+/*
+    height and width: vw or vh
+    margin and padding: %
+    font-size: calc(2px + 1.5vw);
+    img: max-width: 100% (do not exceed 100)
+*/
+
+/*Two column container ends*/
+
+footer{
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 1%;
+    text-align: center;
+}
+
+#time-date{
+    width: 25%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: baseline;
+}
+
+footer a{
+    color: #ecf0f1;
+}
+
+#calculator{
+    background-image: url("calcbackground.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    background-color: #2c3e50;
+    padding: 3%;
+    margin: 3% auto;
+    width: 90%;
+}
+
+#calculator h3{
+    color: #ecf0f1;
+    margin-bottom: 3%;
+}
+
+#calc-inputs{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3%;
+}
+
+#calc-inputs label{
+    font-size: calc(2px + 1.3vw);
+    color: #ecf0f1;
+    padding: 0 1% 0 2%;
+}
+
+#calc-inputs input{
+    width: 20%;
+    padding: 1%;
+    font-size: calc(2px + 1.3vw);
+}
+
+#calc-buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-bottom: 3%;
+}
+
+#calc-buttons button{
+    padding: 1% 3%;
+    font-size: calc(2px + 1.3vw);
+    background-color: #1abc9c;
+    color: #2c3e50;
+    border: none;
+    cursor: pointer;
+    margin: 1%;
+}
+
+#output{
+    color: #ecf0f1;
+    font-size: calc(2px + 2vw);
+    padding: 2%;
+}
+
+/*red text for negative*/
+#output.negative{
+    color: red;
+}
+
+@media screen and (max-width: 1000px){
+    #nav-main{
+        flex-direction: column;
+    }
+    nav, main{
+        width: 100%;
+    }
+    nav ul{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    nav li{
+        width: 18%;
+        padding: 1%;
+        margin: 1%;
+    }
+    #this-one{
+        flex-direction: column;
+    }
+    header{
+        text-align: center;
+    }
+    main{
+        height: 100vh;
+    }
+    #calc-inputs{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #calc-inputs label{
+        width: 40%;
+        text-align: right;
+    }
+    #calc-inputs input{
+        width: 40%;
+        margin-bottom: 2%;
+    }
+}
